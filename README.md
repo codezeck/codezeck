@@ -52,8 +52,8 @@ Atuação como Tech Lead em uma equipe de três integrantes, com responsabilidad
 ## Atividade no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codezeck&amp;show_icons=true&amp;hide_border=true&amp;theme=midnight-purple" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codezeck&amp;layout=compact&amp;hide_border=true&amp;theme=midnight-purple" alt="Linguagens dos repositórios públicos" />
+  <img height="165" src="https://github-readme-stats-vercel.zcy.dev/api?username=codezeck&show_icons=true&hide_border=true&theme=midnight-purple" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats-vercel.zcy.dev/api/top-langs/?username=codezeck&layout=compact&hide_border=true&theme=midnight-purple" alt="Linguagens mais utilizadas" />
 </div>
 
 <p align="center">
@@ -64,4 +64,4 @@ Atuação como Tech Lead em uma equipe de três integrantes, com responsabilidad
   </picture>
 </p>
 
-<p align="center">💜 Codezeck · Tecnologia, aprendizado e construção contínua.</p>
+<p align="center">👾 Codezeck · Tecnologia, aprendizado e construção contínua.</p>
